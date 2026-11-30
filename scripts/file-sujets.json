@@ -1,21 +1,7 @@
 {
   "_lisezmoi": "File d'attente du robot d'articles. Le premier sujet non publie est traite chaque matin, puis retire de la liste. Champs: slug (nom du fichier .md), titre (indicatif, le modele peut l'affiner), keyword (expression exacte a placer dans title/seoTitle/seoDescription), pillar (valeur du schema Zod), type (ville|guide|jouet|mode|saison, pilote les consignes de redaction), source (d'ou vient le sujet), volume et kd viennent de Semrush quand ils existent, sinon absents.",
-  "_maj": "2026-11-27",
+  "_maj": "2026-11-30",
   "sujets": [
-    {
-      "slug": "decoration-gateau-anniversaire-enfant",
-      "mode": "enrichir",
-      "titre": "Enrichir decoration-gateau-anniversaire-enfant",
-      "keyword": "décoration gâteau anniversaire fait maison enfant",
-      "requetes": [
-        "décoration gâteau anniversaire fait maison enfant",
-        "decoration gateau anniversaire enfant"
-      ],
-      "pillar": "lifestyle",
-      "type": "guide",
-      "source": "gsc-enrichir-s48",
-      "impressions": 67
-    },
     {
       "slug": "playmobil-vintage",
       "mode": "enrichir",
