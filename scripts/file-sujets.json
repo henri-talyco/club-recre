@@ -3,6 +3,50 @@
   "_maj": "2026-11-30",
   "sujets": [
     {
+      "slug": "activites-paris-enfant-2-ans",
+      "mode": "enrichir",
+      "titre": "Enrichir activites-paris-enfant-2-ans",
+      "keyword": "que faire avec un enfant de 2 ans",
+      "requetes": [
+        "que faire avec un enfant de 2 ans",
+        "activite enfant 2 ans paris",
+        "activité avec enfant 2 ans",
+        "activité enfant de 2 ans",
+        "activité pour enfant 2 ans"
+      ],
+      "raison": "en baisse, de 267 à 91 affichages (3 dernières semaines contre les 3 d'avant), position 11,3 puis 17,1",
+      "verdict": "baisse",
+      "pillar": "lifestyle",
+      "type": "guide",
+      "source": "suivi-baisse-s49"
+    },
+    {
+      "slug": "idee-cadeau-fille-10-ans",
+      "mode": "enrichir",
+      "titre": "Enrichir idee-cadeau-fille-10-ans",
+      "keyword": "idée cadeau fille 10 ans",
+      "requetes": [
+        "idée cadeau fille 10 ans"
+      ],
+      "pillar": "lifestyle",
+      "type": "guide",
+      "source": "gsc-enrichir-s49",
+      "impressions": 41
+    },
+    {
+      "slug": "reveil-enfant-jour-nuit",
+      "mode": "enrichir",
+      "titre": "Enrichir reveil-enfant-jour-nuit",
+      "keyword": "reveil enfant jour nuit",
+      "requetes": [
+        "reveil enfant jour nuit"
+      ],
+      "pillar": "lifestyle",
+      "type": "guide",
+      "source": "gsc-enrichir-s49",
+      "impressions": 32
+    },
+    {
       "slug": "playmobil-vintage",
       "mode": "enrichir",
       "titre": "Enrichir playmobil-vintage",
@@ -672,6 +716,16 @@
       "source": "semrush-s45",
       "volume": 14800,
       "kd": 29
+    },
+    {
+      "slug": "que-faire-paris",
+      "titre": "Que faire paris : le guide complet",
+      "keyword": "que faire paris",
+      "pillar": "activites",
+      "type": "ville",
+      "source": "semrush-s49",
+      "volume": 8100,
+      "kd": 33
     }
   ],
   "_volumes": "Semrush, base fr. Les sujets sans volume sont de la longue traine vue en Search Console, sous le seuil de mesure Semrush.",
@@ -696,7 +750,10 @@
     "jeux-societe-enfant-4-ans": "2026-11-23",
     "fin-2g-vieux-portable": "2026-11-24",
     "decoration-gateau-anniversaire-enfant": "2026-11-24",
-    "playmobil-vintage": "2026-11-24"
+    "playmobil-vintage": "2026-11-24",
+    "activites-paris-enfant-2-ans": "2026-11-30",
+    "idee-cadeau-fille-10-ans": "2026-11-30",
+    "reveil-enfant-jour-nuit": "2026-11-30"
   },
   "refuses": {
     "activité bébé bordeaux": "2026-10-05, Henri : doublon de visiter-bordeaux-avec-bebe (30/09) et activites-bordeaux-enfant-1-an"
