@@ -3,6 +3,50 @@
   "_maj": "2026-12-07",
   "sujets": [
     {
+      "slug": "activites-nantes-enfant-1-an",
+      "mode": "enrichir",
+      "titre": "Enrichir activites-nantes-enfant-1-an",
+      "keyword": "baby gym nantes",
+      "requetes": [
+        "baby gym nantes",
+        "activite bebe",
+        "15mois",
+        "activite enfant 1 an",
+        "activité bébé 1 an"
+      ],
+      "raison": "en baisse, de 216 à 108 affichages (3 dernières semaines contre les 3 d'avant), position 8,1 puis 9,6",
+      "verdict": "baisse",
+      "pillar": "activites",
+      "type": "ville",
+      "source": "suivi-baisse-s50"
+    },
+    {
+      "slug": "etabli-bricolage-enfant",
+      "mode": "enrichir",
+      "titre": "Enrichir etabli-bricolage-enfant",
+      "keyword": "etabli bricolage enfant",
+      "requetes": [
+        "etabli bricolage enfant"
+      ],
+      "pillar": "activites",
+      "type": "guide",
+      "source": "gsc-enrichir-s50",
+      "impressions": 67
+    },
+    {
+      "slug": "boite-gouter-enfant",
+      "mode": "enrichir",
+      "titre": "Enrichir boite-gouter-enfant",
+      "keyword": "boite a gouter enfant",
+      "requetes": [
+        "boite a gouter enfant"
+      ],
+      "pillar": "lifestyle",
+      "type": "guide",
+      "source": "gsc-enrichir-s50",
+      "impressions": 26
+    },
+    {
       "slug": "reveil-enfant-jour-nuit",
       "mode": "enrichir",
       "titre": "Enrichir reveil-enfant-jour-nuit",
@@ -695,6 +739,16 @@
       "source": "semrush-s49",
       "volume": 8100,
       "kd": 33
+    },
+    {
+      "slug": "ina-vs-oma",
+      "titre": "Ina vs oma : le guide complet",
+      "keyword": "ina vs oma",
+      "pillar": "jouets-vintage",
+      "type": "jouet",
+      "source": "semrush-s50",
+      "volume": 60500,
+      "kd": 30
     }
   ],
   "_volumes": "Semrush, base fr. Les sujets sans volume sont de la longue traine vue en Search Console, sous le seuil de mesure Semrush.",
@@ -722,7 +776,10 @@
     "playmobil-vintage": "2026-11-24",
     "activites-paris-enfant-2-ans": "2026-11-30",
     "idee-cadeau-fille-10-ans": "2026-11-30",
-    "reveil-enfant-jour-nuit": "2026-11-30"
+    "reveil-enfant-jour-nuit": "2026-11-30",
+    "activites-nantes-enfant-1-an": "2026-12-07",
+    "etabli-bricolage-enfant": "2026-12-07",
+    "boite-gouter-enfant": "2026-12-07"
   },
   "refuses": {
     "activité bébé bordeaux": "2026-10-05, Henri : doublon de visiter-bordeaux-avec-bebe (30/09) et activites-bordeaux-enfant-1-an"
